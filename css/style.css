@@ -1,0 +1,210 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+* {
+    font-family: "Inter", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+body {
+    margin-top: 4%;
+}
+.navBar {
+    width: 100%;
+    position: fixed;
+    color: white;
+    background-color: black;
+    top: 0;
+    font-weight: 300;
+    display: grid;
+    grid-template-columns: 150px 5fr 1.1fr 20px;
+    align-items: center;
+    vertical-align: center;
+    z-index: 100;
+    height: 80px;
+}
+.logo {
+    width: 70%;
+    margin: 7%;
+    margin-left: 25%;
+}
+.navBar li, .navBar a:link {
+    list-style: none;
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    margin: 0 10px 0 10px;
+    letter-spacing: 1.5px;
+    font-size: 14.2px;
+    transition: 0.2s ease-in-out;
+}
+.navBar li a {
+    text-align: center;
+    width: 90px;
+    padding: 7.5px 16px;
+    font-weight: 700;
+    line-height: 120%;
+    transition: 0.2s ease-in-out;
+}
+.navBar a:visited {
+    color: white;
+}
+.navBar li:hover {
+    background-color: rgb(128,128,128,.3);
+    border-radius: 7px;
+    cursor: pointer;
+}
+.loginButtons {
+    display: flex;
+    justify-content: space-around;
+}
+.loginButtons a.loginButton {
+    background-color: #1AD1E3;
+    padding: 8px 16px;
+    border-radius: 12px;
+    font-size: 13px;
+    text-align: center;
+    color: black;
+    font-weight: 700;
+    cursor: pointer;
+    width: 80px;
+    transition: 0.2s ease-in-out;
+}
+a.loginButton:hover {
+    background-color: rgb(0,178,207);
+}
+.footer {
+    background-color: black;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    position: relative;
+    margin-top: -10px;
+    clear: both;
+    left: 0;
+    right: 0;
+}
+.footerButton {
+    display: grid;
+    grid-template-columns: 1fr 400px 1fr;
+}
+.footerButton2 {
+    display: flex;
+    justify-content: space-around;
+}
+.footerButton2 button {
+    width: 40px;
+    height: 40px;
+    border-radius: 15px;
+    border: none;
+    background-color: #8080804D;
+    color: white;
+}
+.footerLogo {
+    display: flex;
+    justify-content: space-around;
+}
+.footerLogo img {
+    margin: 15px 0 15px 0;
+    width: 120px;
+}
+.disclaim {
+    color: #7E7E7E;
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    font-size: 13px;
+}
+.footer button {
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+.loginButtons a.profileButton{
+    padding: 8px 16px;
+    width: 130px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 13px;
+    color: white;
+    background-color: #8080804D;
+    transition: 0.2s ease-in-out;
+}
+.loginButtons a.profileButton:hover {
+    background-color: #ccc;
+    color: black;
+}
+.footer button:hover {
+    background-color: #ccc;
+    color: black;
+}
+.adminNav {
+    position: absolute;
+    top: 8%;
+    width: 98.3%;
+    left: -1%;
+    text-align: center;
+    padding: 25px;
+    box-shadow: 0 .4rem .8rem #0005;
+    background-color: white;
+}
+.adminNav a {
+    color: black;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 7.6px 30px;
+    border-radius: 7px;
+    margin: 0px 50px 0 50px;
+}
+.adminNav a:hover {
+    color: white;
+    background-color: black;
+    padding: 7.6px 30px;
+}
+.eventNav {
+    position: absolute;
+    top: 8%;
+    left: -1%;
+    width: 98.3%;
+    text-align: center;
+    padding: 25px;
+    box-shadow: 0 .4rem .8rem #0005;
+    background-color: white;
+}
+.eventNav a {
+    color: black;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 7.6px 30px;
+    border-radius: 7px;
+    margin: 0px 50px 0 50px;
+}
+.eventNav a:hover {
+    color: white;
+    background-color: black;
+}
+
+a.current {
+    color: white;
+    background-color: black;
+}
+@media (max-width: 1800px) {
+    .eventNav, .adminNav {
+        top: 9%;
+    }
+    a.loginButton {
+        margin: 0 15px 0 15px;
+    }
+}
+@media (max-width: 1600px) {
+    .eventNav, .adminNav {
+        width: 97.65%;
+        top: 10%;
+    }
+    .adminNav a {
+        margin: 0 10px 0 10px;
+    }
+}
