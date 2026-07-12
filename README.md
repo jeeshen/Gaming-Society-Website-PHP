@@ -16,7 +16,7 @@ A web-based event management and ticketing system for gaming societies, featurin
 ## Installation
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/gaming-society-event-system.git
+git clone https://github.com/jeeshen/gaming-society-event-system.git
 
 # Navigate to project directory
 cd gaming-society-event-system
